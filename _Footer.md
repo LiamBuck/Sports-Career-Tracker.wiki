@@ -1,0 +1,1 @@
+Input game stats and it will average for the season. Sign up in your position, region, and age for comparison. You can enter physical/combine stats.
